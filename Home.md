@@ -1,2 +1,3 @@
 # WIKI del controlador ASCOM para Domo Astronomico BilbaoMakers
 
+Pendiente de realizar .....
